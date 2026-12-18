@@ -81,12 +81,12 @@ pygmentsUseClasses = true
                 
             [[languages.en.menu.main]]
                 name = "Values"
-                weight = 5.0
+                weight = 4.0
                 url = "values"
                
             [[languages.en.menu.main]]
                 name = "Opportunities"
-                weight = 4.0
+                weight = 5.0
                 url = "opportunities"
 
 
