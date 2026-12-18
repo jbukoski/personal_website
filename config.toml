@@ -78,16 +78,17 @@ pygmentsUseClasses = true
                 name = "Publications"
                 weight = 3.0
                 url = "publications"
+                
+            [[languages.en.menu.main]]
+                name = "Values"
+                weight = 5.0
+                url = "values"
                
             [[languages.en.menu.main]]
                 name = "Opportunities"
                 weight = 4.0
                 url = "opportunities"
 
-            [[languages.en.menu.main]]
-                name = "Values"
-                weight = 5.0
-                url = "values"
 
 #            [[languages.en.menu.main]]
 #                name = "Blog"
