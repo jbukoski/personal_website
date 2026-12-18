@@ -4,7 +4,7 @@ slug: values
 ---
 
 #### Lab Values
-<p style="color: #DC4405;"><strong>Research process matters as much as outputs. Our individual and collaborative work is therefore guided by the following shared values.</strong></p>
+<p><strong>Research process matters as much as outputs. Our individual and collaborative work is therefore guided by the following shared values.</strong></p>
 
 1. <span style="color: #DC4405;"><strong>Psychological safety and respect:</strong></span> we strive to create a safe space in which everyone and their ideas, successes, perspectives, questions, shortfalls, needs, and boundaries are welcome without insecurity or fear of humiliation.
 
