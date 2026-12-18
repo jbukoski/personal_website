@@ -80,7 +80,7 @@ pygmentsUseClasses = true
                 url = "publications"
                 
             [[languages.en.menu.main]]
-                name = "Values"
+                name = "Lab Values"
                 weight = 4.0
                 url = "values"
                
