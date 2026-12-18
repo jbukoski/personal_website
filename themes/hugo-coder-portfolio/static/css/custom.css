@@ -196,4 +196,9 @@ a:after {
   flex-direction: column;
 }
 
+/* Slightly enlarge the navigation tabs. */
+.navigation ul li a {
+  font-size: 1.5rem;
+}
+
 

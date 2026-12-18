@@ -11,7 +11,11 @@ slug: publications
 
 <div class="bibliography">
 
-<p><span class="ref-number">[29]</span> Bhargava Gajre, R., Kadri, A., Adame, M.F., Baez, S.K., Bhatia, N., Bukoski, J.J., Cifuentes-Jara, M., Macreadie, P.I., Qu, S., van Breugel, M., Tang, H., and Friess, D.A. 2026. Ambition disparity reveals unlocked mitigation potential for blue carbon in the Paris Agreement. <em><strong>Nature Climate Change</strong></em>. [Accepted]. preprint DOI: <a href="https://doi.org/10.21203/rs.3.rs-8942230/v1">PDF</a></p>
+<p><span class="ref-number">[31]</span> Selvam, P.P., Gebrie, A., Howell, P., Bukoski, J.J., Arnaud, M., Dao, P.D., Watt, M.S., Bunting, P., Smart, L., Hendy, I., Jaafar, W.S.W.M., Tupper, M., Gomez, A.N., Roy, A.D., Tran, T.V., Flores-de-Santiago, F., de Miguel, S., Reef, R., Macreadie, P.I., Lopez-Martinez, C., Thomas, N., Cardil, A., Mohan, M. 2026. Evaluating mangrove status in Jiquilisco Bay, El Salvador, using multi-temporal satellite data. <em><strong>Discover Conservation</strong></em>. [Accepted]. </p>
+
+<p><span class="ref-number">[30]</span> Bhargava Gajre, R., Kadri, A., Adame, M.F., Baez, S.K., Bhatia, N., Bukoski, J.J., Cifuentes-Jara, M., Macreadie, P.I., Qu, S., van Breugel, M., Tang, H., and Friess, D.A. 2026. Ambition disparity reveals unlocked mitigation potential for blue carbon in the Paris Agreement. <em><strong>Nature Climate Change</strong></em>. [Accepted]. preprint DOI: <a href="https://doi.org/10.21203/rs.3.rs-8942230/v1">PDF</a></p>
+
+<p><span class="ref-number">[29]</span> Gong, M., Wang, Q., Wang, G., A, Y., Xue, B., Wang, Y., Wu, J., Wu, X., Zhou, Q., Golebie, E.J., Bukoski, J.J., Remer, M., Zheng, H., Xu, Z., Yang, Y., Qu, S. 2026. Affluence and government effectiveness explain international trade-driven mangrove loss across space. <em><strong>Geography and Sustainability</strong></em>. 7(6):100575. DOI: <a href="https://doi.org/10.1016/j.geosus.2026.100575">PDF</a></p>
 
 <p><span class="ref-number">[28]</span> Ripple, William J., Wolf, C., Mann, M.E., Rockstrom, J., Pascual, U., Gregg, J.W., Xu, C., Perkins-Kirkpatrick, S.E., Newsome, T.M., Bukoski, J.J., and Prakash, A. 2026. The 2026 state of the climate report: challenges and opportunities. <em><strong>Bioscience</strong></em>. 16:8810. DOI: <a href="https://doi.org/10.1093/biosci/biag125">PDF</a></p>
 
