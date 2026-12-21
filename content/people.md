@@ -102,6 +102,7 @@ slug: people
     <p><strong>Dr. Hayley Peter-Contesse</strong> is a Postdoctoral Scholar in OSU’s Department of Forest Ecosystems and Society. Hayley previously worked as a Junior Researcher at University of Hawaiʻi at Mānoa and earned her PhD in Soil Science and GIS from OSU. She uses GIS, remote sensing, and machine learning to study and map ecosystem carbon cycling in temperate and tropical systems. Hayley is currently helping lead a number of studies related to wildfire impacts on forest carbon cycling at the H.J. Andrews Experimental Forest.</p>
     <div class="person-links">
       <a href="https://github.com/hayleypc"><i class="fab fa-github fa-lg"></i></a> |
+      <a href="https://scholar.google.com/citations?user=3AcDP1UAAAAJ&hl=en&oi=ao"><i class="ai ai-google-scholar-square fa-lg" style="color: #DC4405;"></i></a> |
       <a href="https://www.researchgate.net/profile/Hayley-Peter-Contesse"><i class="ai ai-researchgate" style="color: #DC4405;"></i></a> |
       <a href="https://www.linkedin.com/in/hayley-peter-contesse/"><i class="fab fa-linkedin"></i></a> |
       <a href="mailto:petercoh@oregonstate.edu"><i class="fas fa-envelope"></i></a>
