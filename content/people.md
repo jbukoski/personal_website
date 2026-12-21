@@ -63,9 +63,13 @@ slug: people
   .people-heading {
     font-weight: bold;
     font-size: 1.6em;
-    color: #DC4405;
+    color: #000;
     margin-top: 0;
     line-height: 1.4; /* looser line height */
+  }
+  
+  .person-details p strong {
+    color: #DC4405;
   }
 </style>
 
@@ -116,7 +120,7 @@ slug: people
       <a href="https://scholar.google.com/citations?user=V3xsLZkAAAAJ&hl=en&oi=ao"><i class="ai ai-google-scholar-square fa-lg" style="color: #DC4405;"></i></a> |
       <a href="https://www.researchgate.net/profile/Justin-Coughlin-2"><i class="ai ai-researchgate" style="color: #DC4405;"></i></a> |
       <a href="https://www.linkedin.com/in/justingcoughlin/"><i class="fab fa-linkedin"></i></a> |
-      <a href="mailto:couhglinj@oregonstate.edu"><i class="fas fa-envelope"></i></a>
+      <a href="mailto:justin.coughlin@oregonstate.edu"><i class="fas fa-envelope"></i></a>
     </div>
   </div>
 </div>
@@ -141,7 +145,7 @@ slug: people
     <p><strong>Jamie McMurray</strong> is currently pursuing a Master of Science in Forest Ecosystems and Society. She holds double degrees in Business Administration and Sustainability from Oregon State University. Her interests center on sustainable business, biodiversity, and climate governance, with a focus on how organizations respond to environmental issues and climate policy. Her Master's thesis research is focused on how boundary spanning organizations make sense of an evolving and contested carbon market. Jamie is co-advised by <a href="https://directory.forestry.oregonstate.edu/people/panwar-rajat">Dr. Rajat Panwar</a>.</p>
     <div class="person-links">
       <a href="https://www.linkedin.com/in/jamie-mcmurray/"><i class="fab fa-linkedin"></i></a> |
-      <a href="mailto:petercoh@oregonstate.edu"><i class="fas fa-envelope"></i></a>
+      <a href="mailto:jamie.mcmurray@oregonstate.edu"><i class="fas fa-envelope"></i></a>
     </div>
   </div>
 </div>
@@ -173,7 +177,7 @@ slug: people
 </div>
 
 
-<hr style:"border: none; height 1px; background-color: #d3d3d3;">
+<hr class="divider">
 <h4 class="people-heading">Alumni & Lab Affiliates</h4>
 <br>
 
@@ -182,7 +186,7 @@ slug: people
     <img src="./tri.jpg" alt="Tri Nam Huynh">
   </div>
   <div class="person-details">
-    <p><strong>Tri Nam Huynh</strong> is a Master's student at Nong Lam University in Ho Chi Minh, Vietnam, and was a visiting summer intern through the Branching Borders program at OSU. Tri stayed for two months at Corvallis, where he helped Jacob and Prof. Heesung Woo analyze a terrestrial LiDAR scan dataset of mangrove forest structure in the Can Gio Biosphere Reserve downstream of Ho Chi Minh City. Tri has returned to Vietnam to finish his Master's degree, but continue to collaborate with Jacob & Heesung.</p>
+    <p><strong>Tri Nam Huynh</strong> is a Master's student at Nong Lam University in Ho Chi Minh, Vietnam, and was a visiting summer intern through the Branching Borders program at OSU. Tri stayed for two months at Corvallis, where he helped Jacob and Prof. Heesung Woo analyze a terrestrial LiDAR scan dataset of mangrove forest structure in the Can Gio Biosphere Reserve downstream of Ho Chi Minh City. Tri has returned to Vietnam to finish his Master's degree, but continues to collaborate with Jacob & Heesung.</p>
     <div class="person-links">
       <a href="https://www.linkedin.com/in/trihuynh97/"><i class="fab fa-linkedin"></i></a> |
       <a href="mailto:huynhnamtri97@gmail.com"><i class="fas fa-envelope"></i></a>
@@ -221,7 +225,7 @@ slug: people
     <img src="./sebastian.jpg" alt="Sebastian Hjelström">
   </div>
   <div class="person-details">
-    <p><strong>Sebastian Hjelström</strong> was a visiting summer intern through the Branching Border's international internship program at OSU's College of Forestry. He spent two months at OSU, where he collaborated with our research group on data analyses of wildfire effects on forest structure and emisisons. Sebastian received a competitive fellowship to attend the University of British Columbia and receive his Master's of Forestry shortly after his internship. Sebastian has since returned home to Sweden where he is now working in the forestry sector.</p>
+    <p><strong>Sebastian Hjelström</strong> was a visiting summer intern through the Branching Borders international internship program at OSU's College of Forestry. He spent two months at OSU, where he collaborated with our research group on data analyses of wildfire effects on forest structure and emissions. Sebastian received a competitive fellowship to attend the University of British Columbia and receive his Master's of Forestry shortly after his internship. Sebastian has since returned home to Sweden where he is now working in the forestry sector.</p>
     <div class="person-links">
       <a href="https://www.linkedin.com/in/sebastian-hjelstr%C3%B6m/"><i class="fab fa-linkedin"></i></a> |
       <a href="mailto:sebastian.hjelstrom@gmail.com"><i class="fas fa-envelope"></i></a>
